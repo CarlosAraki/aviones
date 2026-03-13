@@ -1,0 +1,17 @@
+{
+  "origins": ["GRU", "CGH", "BSB"],
+  "destinations": ["LIS", "OPO", "MAD"],
+  "departure_date_range": {
+    "start": "2025-04-01",
+    "end": "2025-06-30"
+  },
+  "return_date_range": {
+    "start": "2025-04-15",
+    "end": "2025-07-15"
+  },
+  "target_price_brl": 2500,
+  "days_in_destination_min": 7,
+  "days_in_destination_max": 30,
+  "nights_in_destination_min": 6,
+  "nights_in_destination_max": 29
+}

@@ -1,0 +1,12 @@
+services:
+  flight-monitor:
+    build: .
+    container_name: flight-monitor
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Persiste o banco SQLite para não perder histórico ao reiniciar
+      - ./data:/app/data
+      # Permite sobrescrever config sem rebuild (opcional)
+      - ./flights_config.json:/app/flights_config.json:ro
